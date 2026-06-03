@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="24" fill="#1e1e24"/>
+  <!-- Overlapping circles representing interaction and visual layers -->
+  <circle cx="52" cy="64" r="28" fill="#ffbd59" fill-opacity="0.75"/>
+  <circle cx="76" cy="64" r="28" fill="#ff6b6b" fill-opacity="0.75"/>
+  <!-- Elegant overlay text -->
+  <text x="64" y="70" font-family="'Poppins', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="1px">UI/UX</text>
+</svg>
